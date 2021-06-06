@@ -13,4 +13,12 @@ You can make use of the exposed variables in your own `ScoreGenerations.lua` scr
 - `minSeconds` - elapsed time in seconds the player must finish below for a higher time bonus.
 - `maxSeconds` - elapsed time in seconds the player must finish below for a time bonus.
 
+If you need to use any math extensions, there are five included with **Score Generations**' math library, but you can always implement your own in your Lua script.
+
+- `math.round(num)` - returns the input number rounded to the nearest integer.
+- `math.sign(num)` - returns either a positive or a negative number to indicate whether or not the input number was either.
+- `math.clamp(num, min, max)` - returns the input number clamped to the minimum or maximum value.
+- `math.lerp(from, to, t)` - returns the input number linearly interpolated between `from` and `to` by `t`.
+- `math.isNaN(number)` - returns whether or not the input number was actually a number.
+
 To call a function you've written in Lua, just call it as you would normally in the fields for the bonus algorithms in the configuration - **Score Generations** will automatically use the `return` keyword.
