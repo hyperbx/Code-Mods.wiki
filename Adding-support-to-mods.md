@@ -2,6 +2,7 @@
 
 ## Guidelines
 - If you want to add a custom score system to your mod, include `ScoreGenerations.ini` containing *only* the Score section.
+- If you want to add a custom bonus algorithm to your mod, include `ScoreGenerations.ini` and `ScoreGenerations.lua` in the mod root.
 - If you want to add support for the score counter to your HUD mod, include `ScoreGenerations.ini` containing *only* the Developer section with `customXNCP` enabled (this is only necessary if you've modified the layout of the HUD).
 - If you want to add ranking support to your mod, include `ScoreGenerations.ini` containing *only* the rank tables and nothing else.
 
