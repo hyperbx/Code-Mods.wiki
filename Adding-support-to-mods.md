@@ -1,4 +1,4 @@
-**Score Generations** will scan your list of active mods on boot to check if any of them contain `ScoreGenerations.ini` - upon detection, it'll load it and merge with the last written settings and rank tables.
+**Score Generations** will scan your list of active mods on boot to check if any of them contain `ScoreGenerations.ini` in the mod root (alongside `mod.ini`) - upon detection, it'll load it and merge with the last written settings and rank tables.
 
 ## Guidelines
 - If you want to add a custom score system to your mod, include `ScoreGenerations.ini` containing *only* the Score section.
