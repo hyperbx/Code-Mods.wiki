@@ -22,3 +22,5 @@ If you need to use any math extensions, there are five included with **Score Gen
 - `math.isNaN(number)` - returns whether or not the input number was actually a number.
 
 To call a function you've written in Lua, just call it as you would normally in the fields for the bonus algorithms in the configuration - **Score Generations** will automatically use the `return` keyword.
+
+If you need to see the result of any of the exposed variables, enable the Lua Debugger option in the configuration and enter the results screen - it'll spit out some debug information into the console.
