@@ -12,6 +12,6 @@ C=15000
 ```
 
 The time bonus is calculated with the following criteria;
-- For every second above the minimum required bonus time (`minSeconds`), add 10 points.
+- For every second above the minimum required bonus time (`minSeconds`), add 10 points - then multiply the result by 10.
 - For every 10 seconds above the maximum allowed bonus time (`maxSeconds`), add 10 points.
 - If you've long passed the maximum allowed bonus time, you will not be rewarded anything.
