@@ -12,6 +12,7 @@ You can make use of the exposed variables in your own `ScoreGenerations.lua` scr
 - `scoreLimit` - the maximum amount of score the player can obtain.
 - `minSeconds` - elapsed time in seconds the player must finish below for a higher time bonus.
 - `maxSeconds` - elapsed time in seconds the player must finish below for a time bonus.
+- `stageID` - the current stage ID.
 
 If you need to use any math extensions, there are five included with **Score Generations**' math library, but you can always implement your own in your Lua script.
 
