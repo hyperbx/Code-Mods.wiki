@@ -2,7 +2,19 @@
 
 You can make use of the exposed variables in your own `ScoreGenerations.lua` script which you can include with your mod alongside `ScoreGenerations.ini`.
 
-- `totalRingCount` - total number of rings obtained throughout the stage.
+- `totalRingCount` - total number of rings obtained by the player.
+- `totalEnemies` - total number of enemies destroyed by the player.
+- `totalPhysics` - total number of physics objects destroyed by the player.
+- `totalPointMarkers` - total number of checkpoints passed by the player.
+- `totalRedRings` - total number of red rings obtained by the player.
+- `totalRainbowRings` - total number of rainbow rings passed by the player.
+- `totalItemBoxes` - total number of item boxes obtained by the player.
+- `totalSuperRings` - total number of super rings obtained by the player.
+- `totalTricks` - total number of tricks performed by the player.
+- `totalDashRings` - total number of dash rings passed by the player.
+- `totalQuickSteps` - total number of quick steps performed by the player.
+- `totalDrifts` - total number of drifts performed by the player.
+- `totalBalloons` - total number of balloons destroyed by the player.
 - `totalVelocity` - total velocity built up throughout the stage when passing checkpoints.
 - `ringCount` - number of rings the player finished with.
 - `minutes` - minutes on the timer.
