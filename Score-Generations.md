@@ -66,3 +66,14 @@ If you need to use any math extensions, there are five included with **Score Gen
 To call a function you've written in Lua, just call it as you would normally in the fields for the bonus algorithms in the configuration - **Score Generations** will automatically use the `return` keyword.
 
 If you need to see the result of any of the exposed variables, enable the Lua Debugger option in the configuration and enter the results screen - it'll spit out some debug information into the console.
+
+# Using the API
+
+**Score Generations** provides a simple API that you can use in your C++ DLL mod. It's so simple that it's just a [single header file](https://github.com/HyperBE32/App-Extension-Mods/blob/main/Sonic%20Generations/ScoreGenerations/lib/ScoreGenerationsAPI.h) you drop into your project and you're ready to go. You'll need to include it somewhere though.
+
+- `void AddScore(int scoreToReward)` - adds score to the current score counter.
+- `void SetScore(int score)` - sets the current score counter to the input number.
+- `int GetScore()` - returns the current score.
+- `void ForceConfiguration(const char* path)` - forces a `ScoreGenerations.ini` configuration to load from the input path (this should be used in `PostInit`).
+
+All of the above functions will return if Score Generations isn't loaded, since the functions will be null pointers. Please ensure that `ScoreGenerations.dll` is attached and up-to-date before running these functions.
