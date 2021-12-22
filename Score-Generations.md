@@ -69,11 +69,24 @@ If you need to see the result of any of the exposed variables, enable the Lua De
 
 # Using the API
 
-**Score Generations** provides a simple API that you can use in your C++ DLL mod. It's so simple that it's just a [single header file](https://github.com/HyperBE32/App-Extension-Mods/blob/main/Sonic%20Generations/ScoreGenerations/lib/ScoreGenerationsAPI.h) you drop into your project and you're ready to go. You'll need to include it somewhere though.
+**Score Generations** provides a simple API that you can use in your C++ DLL mod. It's so simple that it's just a [few header files](https://github.com/HyperBE32/App-Extension-Mods/tree/main/Sonic%20Generations/ScoreGenerations/lib) you drop into your project and you're ready to go. You'll need to include it somewhere though.
 
 - `void AddScore(int scoreToReward)` - adds score to the current score counter.
 - `void SetScore(int score)` - sets the current score counter to the input number.
-- `int GetScore()` - returns the current score.
 - `void ForceConfiguration(const char* path)` - forces a `ScoreGenerations.ini` configuration to load from the input path (this should be used in `PostInit`).
+- `int GetScore()` - returns the current score.
+- `int GetTotalScore()` - returns the current total score.
+- `int GetRank()` - returns the current rank based on the total score (this can be cast to `RankType`).
+- `bool IsStageForbidden()` - returns whether or not the current stage ID is forbidden.
+- `int ComputeTimeBonus()` - computes and returns the current time bonus.
+- `int ComputeRingBonus()` - computes and returns the current ring bonus.
+- `int ComputeSpeedBonus()` - computes and returns the current speed bonus.
+- `int ComputeUserBonus()` - computes and returns the current user bonus.
+- `Statistics::Totals GetStatistics()` - returns the table of statistics for current totals.
+- `Tables::ScoreTable GetScoreTable()` - returns the score table.
+- `std::unordered_map<std::string, Tables::RankTable> GetRankTables()` - returns the rank tables as an unordered map.
+- `Tables::BonusTable GetBonusTable()` - returns the bonus table.
+- `Tables::MultiplierTable GetMultiplierTable()` - returns the multiplier table.
+- `Tables::TimerTable GetTimerTable()` - returns the timer table.
 
 All of the above functions will return if Score Generations isn't loaded, since the functions will be null pointers. Please ensure that `ScoreGenerations.dll` is attached and up-to-date before running these functions.
