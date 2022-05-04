@@ -90,5 +90,6 @@ If you need to see the result of any of the exposed variables, enable the Lua De
 - `Tables::TimerTable GetTimerTable()` - returns the timer table.
 - `void SetVisibility(bool isVisible)` - sets the visibility of the score counter (requires stage reload).
 - `bool GetVisibility()` - gets the visibility of the score counter.
+- `bool IsAttached()` - checks if the Score Generations module is loaded and returns if it is.
 
 All of the above functions will return if Score Generations isn't loaded, since the functions will be null pointers. Please ensure that `ScoreGenerations.dll` is attached and up-to-date before running these functions.
