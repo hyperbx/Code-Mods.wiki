@@ -75,7 +75,7 @@ If you need to see the result of any of the exposed variables, enable the Lua De
 - `void SetScore(int score)` - sets the current score counter to the input number.
 - `void ForceConfiguration(const char* path)` - forces a `ScoreGenerations.ini` configuration to load from the input path (this should be used in `PostInit`).
 - `int GetScore()` - returns the current score.
-- `int GetTotalScore()` - returns the current total score.
+- `int GetTotalScore()` - computes and returns the current total score.
 - `int GetRank()` - returns the current rank based on the total score (this can be cast to `RankType`).
 - `bool IsStageForbidden()` - returns whether or not the current stage ID is forbidden.
 - `int ComputeTimeBonus()` - computes and returns the current time bonus.
@@ -88,5 +88,7 @@ If you need to see the result of any of the exposed variables, enable the Lua De
 - `Tables::BonusTable GetBonusTable()` - returns the bonus table.
 - `Tables::MultiplierTable GetMultiplierTable()` - returns the multiplier table.
 - `Tables::TimerTable GetTimerTable()` - returns the timer table.
+- `void SetVisibility(bool isVisible)` - sets the visibility of the score counter (requires stage reload).
+- `bool GetVisibility()` - gets the visibility of the score counter.
 
 All of the above functions will return if Score Generations isn't loaded, since the functions will be null pointers. Please ensure that `ScoreGenerations.dll` is attached and up-to-date before running these functions.
