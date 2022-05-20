@@ -45,9 +45,11 @@ You can make use of the exposed variables in your own `ScoreGenerations.lua` scr
 - `totalDrifts` - total number of drifts performed by the player.
 - `totalBalloons` - total number of balloons destroyed by the player.
 - `totalVelocity` - total velocity built up throughout the stage when passing checkpoints.
+- `maxVelocity` - the highest velocity recorded in the stage.
 - `ringCount` - number of rings the player finished with.
 - `minutes` - minutes on the timer.
 - `seconds` - seconds on the timer.
+- `milliseconds` - milliseconds on the timer.
 - `elapsedTime` - total amount of time passed in seconds.
 - `score` - total score the player finished with.
 - `scoreLimit` - the maximum amount of score the player can obtain.
