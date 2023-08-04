@@ -3,6 +3,8 @@
 
 To use it, open the command line (`cmd.exe`/`wt.exe`) - running `RFL2HMM.exe` with no arguments will display usage information.
 
+If you're having trouble running the application, please ensure you're in the right directory and have installed the .NET 7.0 runtime ([x86](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.9-windows-x86-installer)/[x64](https://dotnet.microsoft.com/en-us/download/dotnet/thank-you/runtime-desktop-7.0.9-windows-x64-installer)). The quickest way to open the right folder in Command Prompt is to click on the address bar in File Explorer when navigated inside the folder containing `RFL2HMM.exe` and type `cmd.exe`.
+
 For the first argument, you must provide the name of the reflection type. There's not really a consistent way to identify which reflection types belong to which files, so you'll have to go off intuition.
 
 Here are some example known reflection types;
