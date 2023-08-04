@@ -26,6 +26,6 @@ For the third argument, you must provide your modified `*.rfl` file.
 And if all goes right, you should receive a new `*.hmm` file containing your modifications.
 
 # Using the output Hedge Mod Manager code
-If you simply want to use the output code in your mod as a replacement for `*.rfl` files, convert all of your modified files to codes and combine them into one file in your mod folder. Then open `mod.ini` and for the `CodeFile` field, enter the name of your code file containing all the code.
+If you simply want to use the output code in your mod as a replacement for `*.rfl` files, make a backup of all of your modified `*.rfl` files and convert them all to codes via **RFL2HMM** and combine them into one file in your mod folder. Then open `mod.ini` and for the `CodeFile` field, enter the name of your code file containing all the code.
 
 If you're making changes to `SonicParameters` data that you wish to commit to the code file on the Hedge Mod Manager repository, [make a pull request](https://github.com/thesupersonic16/HedgeModManager/pulls) and it'll be reviewed in due time.
